@@ -11,6 +11,7 @@ Built with **React**, **Vite**, **Tailwind CSS**, and featuring animations with 
 - **Hidden terminal easter egg**: press <kbd>`</kbd> or click the `>_` icon in the navbar
 - **English / Spanish** switch, remembered between visits
 - **Experience timeline** with work and education
+- **AI video creation** section with case studies (process, role split between my work and AI, lazy-loaded samples); data in `src/assets/data/aiContent.js`
 - **Custom Mouse Halo** effect
 - **Modern, responsive design**
 - Animated sections (Framer Motion)
