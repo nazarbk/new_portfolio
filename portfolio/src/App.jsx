@@ -4,6 +4,7 @@ import About from './assets/components/About';
 import Experience from "./assets/components/Experience";
 import Skills from "./assets/components/Skills";
 import Projects from "./assets/components/Projects";
+import AIContent from "./assets/components/AIContent";
 import Contact from "./assets/components/Contact";
 import Footer from "./assets/components/Footer";
 import Terminal from "./assets/components/Terminal";
@@ -63,6 +64,7 @@ export default function App() {
           <Experience />
           <Skills />
           <Projects />
+          <AIContent />
           <Contact />
         </main>
         <Footer onOpenTerminal={openTerminal} />

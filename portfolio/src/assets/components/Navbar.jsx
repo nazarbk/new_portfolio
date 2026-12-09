@@ -46,6 +46,7 @@ export default function Navbar({ onOpenTerminal }) {
     { href: "#experience", text: t.nav.experience },
     { href: "#skills", text: t.nav.skills },
     { href: "#projects", text: t.nav.projects },
+    { href: "#ai-content", text: t.nav.aiContent },
   ];
 
   return (
